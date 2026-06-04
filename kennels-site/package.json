@@ -1,0 +1,12 @@
+{
+  "name": "koppeschaar-kennels",
+  "version": "1.0.0",
+  "description": "Koppeschaar Kennels - Premium Canine Care Website",
+  "scripts": {
+    "start": "serve public",
+    "build": "echo 'Static site, no build needed'"
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
